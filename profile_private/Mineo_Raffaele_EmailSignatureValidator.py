@@ -43,6 +43,8 @@ def check(path, n_paragraphs, n_soft_breaks, n_links, full):
         for phrase in ("Member, IEEE", "Organizing Committee", "Paper Selection Committee: IPMI 2027", "Associate Editor", "Lead Guest Editor", "Area Chair", "MICCAI", "ICASSP", "IJCNN", "FG", "ISBI 2027", "DIEEI", "Polo Tecnologico"):
             assert phrase in text, f"Full signature missing: {phrase}"
         assert text.index("Organizing Committee") < text.index("Paper Selection Committee: IPMI 2027") < text.index("Associate Editor") < text.index("Lead Guest Editor") < text.index("Area Chair")
+        assert "Associate Editor: Frontiers in Digital Health - Frontiers in Communication" in text, "Both Associate Editor venues must be present in rank order"
+        assert text.count("Associate Editor:") == 1, "Use a single Associate Editor role group"
         assert text.count("Paper Selection Committee: IPMI 2027") == 1, "IPMI committee appointment must appear exactly once"
         assert text.index("MICCAI") < text.index("ICASSP") < text.index("IJCNN") < text.index("FG") < text.rindex("IEEE ISBI")
         assert [p.paragraph_format.space_after for p in doc.paragraphs] == [Pt(3.5), Pt(3.5), Pt(3.5), Pt(0)], "The full signature needs three equal 3.5pt inter-block gaps"

@@ -31,7 +31,9 @@ def profile_record():
     assert len(matches) == 1 and len(data["publications"]) == 28
     record = matches[0]
     assert record["year"] == 2027 and record["eventYear"] == 2025
-    assert record["volume"] == "16489" and record["publisher"] == "Springer"
+    assert record["volume"] == "16489" and record["publisher"] == "Springer Nature"
+    assert record["pages"] == "155-165" and "pages={155}" in record["bibtex"]
+    assert "organization={Springer Nature}" in record["bibtex"]
     assert "@inproceedings{mineo2027advancing," in record["bibtex"]
     return record
 
@@ -97,14 +99,16 @@ def patch_xlsx(rec):
         patched = sheet_bytes
         for col, new_value in modifications.items():
             patched = patch_cell(patched, f"{col}{index}", new_value, numeric=col=="F")
-        assert patched != sheet_bytes
+        if patched == sheet_bytes:
+            print("XLSX already synchronized")
+            return
         tmp = XLSX.with_suffix(".tmp.xlsx")
         with ZipFile(tmp,"w") as zo:
             for item in zi.infolist():
                 payload = patched if item.filename=="xl/worksheets/sheet1.xml" else zi.read(item.filename)
                 zo.writestr(item,payload)
     os.replace(tmp,XLSX)
-    print(f"XLSX row {index}: bibliographic year 2027; publisher/series/volume/BibTeX updated, table style intact")
+    print(f"XLSX row {index}: verified Springer LNCS 16489, pp. 155-165, author-provided BibTeX updated; table style intact")
 
 
 def replace_paragraph_runs(paragraph, text):
@@ -128,6 +132,7 @@ def patch_docx(rec):
     replace_paragraph_runs(doc.paragraphs[i+2],f"{rec['venue']} - Conference - {rec['acronym']}")
     doc.save(DOCX)
     reread=Document(DOCX)
+    assert reread.paragraphs[i+2].text == f"{rec['venue']} - Conference - {rec['acronym']}"
     assert reread.paragraphs[i].text==f"2027 - {TITLE}"
     assert "LNCS" in reread.paragraphs[i+2].text or "Lecture Notes in Computer Science" in reread.paragraphs[i+2].text
     print(f"DOCX paragraph {i+1}: bibliographic year 2027 and Springer LNCS 16489 updated")

@@ -17,7 +17,7 @@ La sua traiettoria di ricerca parte dall'analisi di segnali cerebrali e neuroima
 
 La linea cardiovascolare ha portato alla famiglia brevettuale "Angiographic image processing method and system", comprendente il brevetto italiano n. 102024000014434, concesso da UIBM il 20 luglio 2026, e l'estensione internazionale PCT/IB2025/056252 pubblicata come WO 2025/262634 A1. La famiglia protegge l'elaborazione angiografica AI-based alla base della linea di ricerca STARFLOW.
 
-L'attività di servizio scientifico comprende il ruolo di Associate Editor di Frontiers in Communication dal 2026 e di Lead Guest Editor per Cognitive Computation nel 2026, oltre a incarichi nel 2026 come Area Chair di MICCAI, Organizing Committee di IEEE ISBI (Associate to Technical Program Chairs) e Session Chair a EEAI, e nel 2027 come Area Chair di IJCNN, IEEE FG, IEEE ICASSP e IEEE ISBI, oltre al distinto incarico nell'Organizing Committee di IEEE ISBI, nonché organizzazione di workshop, challenge e special session. Ha svolto attività di reviewing per journal, conference e workshop internazionali, includendo IEEE Transactions on Medical Imaging, Pattern Recognition, Nature Communications, Frontiers in Digital Health, Frontiers in Aging Neuroscience, BMC Medical Informatics and Decision Making, Frontiers in Medicine, IEEE Transactions on Biomedical Engineering e numerose altre sedi riportate integralmente nella sezione canonica seguente.
+L'attività di servizio scientifico comprende il ruolo di Associate Editor di Frontiers in Communication e Frontiers in Digital Health dal 2026 e di Lead Guest Editor per Cognitive Computation nel 2026, oltre a incarichi nel 2026 come Area Chair di MICCAI, Organizing Committee di IEEE ISBI (Associate to Technical Program Chairs) e Session Chair a EEAI, e nel 2027 come Area Chair di IJCNN, IEEE FG, IEEE ICASSP e IEEE ISBI, oltre al distinto incarico nell'Organizing Committee di IEEE ISBI, nonché organizzazione di workshop, challenge e special session. Ha svolto attività di reviewing per journal, conference e workshop internazionali, includendo IEEE Transactions on Medical Imaging, Pattern Recognition, Nature Communications, Frontiers in Digital Health, Frontiers in Aging Neuroscience, BMC Medical Informatics and Decision Making, Frontiers in Medicine, IEEE Transactions on Biomedical Engineering e numerose altre sedi riportate integralmente nella sezione canonica seguente.
 
 Svolge inoltre attività didattica come Teaching Tutor presso l'Università di Catania, mentoring e research advising, e partecipa a società scientifiche e technical communities IEEE, ACM e CVPL. La sua attività comprende anche collaborazioni scientifiche e industriali con INGV, AOU Città della Salute e della Scienza di Torino, Max Planck Institute for Intelligent Systems, STMicroelectronics R&D Power and Discrete e DeepSensing S.r.l.
 
@@ -35,7 +35,7 @@ His research trajectory began with brain-signal analysis and EEG/fMRI neuroimagi
 
 The cardiovascular research line led to the patent family "Angiographic image processing method and system", including Italian patent no. 102024000014434, granted by UIBM on 20 July 2026, and international PCT application PCT/IB2025/056252, published as WO 2025/262634 A1. The family protects AI-based angiographic processing underpinning the STARFLOW research line.
 
-His scientific service includes serving as Associate Editor of Frontiers in Communication since 2026 and Lead Guest Editor of Cognitive Computation in 2026, together with 2026 service as MICCAI Area Chair, Associate to Technical Program Chairs on the IEEE ISBI Organizing Committee and EEAI Session Chair, followed in 2027 by IJCNN, IEEE FG, IEEE ICASSP and IEEE ISBI Area Chair roles and the separate IEEE ISBI Organizing Committee appointment, as well as workshop, challenge and special-session organization roles. He has reviewed for international journals, conferences and workshops, including IEEE Transactions on Medical Imaging, Pattern Recognition, Nature Communications, Frontiers in Digital Health, Frontiers in Aging Neuroscience, BMC Medical Informatics and Decision Making, Frontiers in Medicine, IEEE Transactions on Biomedical Engineering, and the full set of venues listed in the canonical profile below.
+His scientific service includes serving as Associate Editor of Frontiers in Communication and Frontiers in Digital Health since 2026 and Lead Guest Editor of Cognitive Computation in 2026, together with 2026 service as MICCAI Area Chair, Associate to Technical Program Chairs on the IEEE ISBI Organizing Committee and EEAI Session Chair, followed in 2027 by IJCNN, IEEE FG, IEEE ICASSP and IEEE ISBI Area Chair roles and the separate IEEE ISBI Organizing Committee appointment, as well as workshop, challenge and special-session organization roles. He has reviewed for international journals, conferences and workshops, including IEEE Transactions on Medical Imaging, Pattern Recognition, Nature Communications, Frontiers in Digital Health, Frontiers in Aging Neuroscience, BMC Medical Informatics and Decision Making, Frontiers in Medicine, IEEE Transactions on Biomedical Engineering, and the full set of venues listed in the canonical profile below.
 
 He also contributes to teaching as a Teaching Tutor at the University of Catania, mentoring and research advising, and participates in IEEE, ACM and CVPL scientific societies and technical communities. His collaborations include INGV, AOU Città della Salute e della Scienza in Turin, the Max Planck Institute for Intelligent Systems, STMicroelectronics R&D Power and Discrete, and DeepSensing S.r.l.
 
@@ -118,6 +118,7 @@ PATENTS, INVENTIONS AND TECHNOLOGY TRANSFER
 ACADEMIC SERVICE AND LEADERSHIP
 Editorial roles
 - Associate Editor - Frontiers in Communication (2026–)
+- Associate Editor - Frontiers in Digital Health (2026–)
 - Lead Guest Editor - Cognitive Computation, Special Issue “Cognitive and Multimodal Sign Language Processing: Recognition, Understanding, Translation, Generation, and Inclusive Interaction” (2026)
 
 Area / program leadership
@@ -231,9 +232,11 @@ Current maintained records: 28
 
 1. 2027 | Conference | Advancing Healthcare with Multimodal AI: Enhanced Diagnosis, Cognitive Monitoring, and Inclusive Medical Communication
    Authors: Raffaele Mineo
-   Venue: Medical Image Computing and Computer Assisted Intervention -- MICCAI 2025 Doctoral Symposium; Lecture Notes in Computer Science, vol. 16489 (Springer)
+   Venue: Medical Image Computing and Computer Assisted Intervention -- MICCAI 2025 Doctoral Symposium, Daejeon, South Korea, September 23-27, 2025, Proceedings; Lecture Notes in Computer Science, vol. 16489, pp. 155-165 (Springer Nature)
    Event year: 2025 (Doctoral Symposium held alongside MICCAI 2025)
    Citation key: mineo2027advancing
+   Proceedings: https://link.springer.com/book/10.1007/978-3-032-25244-9
+   eBook release: 24 November 2026; bibliographic year 2027.
 
 2. 2026 | Conference | SignEval 2026 Challenge Results [joint first author]
    Authors: Ahmed Abul Hasanaath, Raffaele Mineo, Hamzah Luqman, Sarah Alyami, Maad Alowaifeer, Amelia Sorrenti, Gaia Caligiore, Sabina Fontana, Egidio Ragonese, Giovanni Bellitto, Federica Proietto Salanitri, Concetto Spampinato, Motaz Alfarraj, Mufti Mahmud, Simone Palazzo, Nour Imane Zeghib

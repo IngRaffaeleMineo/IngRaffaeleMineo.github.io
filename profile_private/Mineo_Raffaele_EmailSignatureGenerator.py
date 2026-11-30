@@ -39,7 +39,7 @@ FULL_IDENTITY = [
 FULL_ROLES = [
     [("text", "Organizing Committee: IEEE ISBI 2027, Associate to Technical Program Chairs")],
     [("text", "Paper Selection Committee: IPMI 2027")],
-    [("text", "Associate Editor: Frontiers in Communication")],
+    [("text", "Associate Editor: Frontiers in Digital Health - Frontiers in Communication")],
     [("text", "Lead Guest Editor: Springer Cognitive Computation")],
     [("text", "Area Chair: MICCAI - IEEE ICASSP - IJCNN - IEEE FG - IEEE ISBI")],
 ]

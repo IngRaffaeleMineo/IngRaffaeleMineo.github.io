@@ -164,6 +164,7 @@ window.PROFILE_DATA = {
   "service": {
     "Editorial roles": [
       "Associate Editor - Frontiers in Communication (2026–)",
+      "Associate Editor - Frontiers in Digital Health (2026–)",
       "Lead Guest Editor - Cognitive Computation, Special Issue “Cognitive and Multimodal Sign Language Processing: Recognition, Understanding, Translation, Generation, and Inclusive Interaction” (2026)"
     ],
     "Area / program leadership": [
@@ -663,7 +664,7 @@ window.PROFILE_DATA = {
     {
       "title": "Advancing Healthcare with Multimodal AI: Enhanced Diagnosis, Cognitive Monitoring, and Inclusive Medical Communication",
       "authors": "Raffaele Mineo",
-      "venue": "Medical Image Computing and Computer Assisted Intervention -- MICCAI 2025 Doctoral Symposium; Lecture Notes in Computer Science, vol. 16489 (Springer)",
+      "venue": "Medical Image Computing and Computer Assisted Intervention -- MICCAI 2025 Doctoral Symposium, Daejeon, South Korea, September 23-27, 2025, Proceedings; Lecture Notes in Computer Science, vol. 16489, pp. 155-165 (Springer Nature)",
       "acronym": "MICCAI DS",
       "type": "Conference",
       "year": 2027,
@@ -672,11 +673,13 @@ window.PROFILE_DATA = {
       "jointFirst": false,
       "topic": "synthesis",
       "eventYear": 2025,
-      "booktitle": "Medical Image Computing and Computer Assisted Intervention -- MICCAI 2025 Doctoral Symposium",
+      "booktitle": "Medical Image Computing and Computer Assisted Intervention--MICCAI 2025 Doctoral Symposium: Held in Conjunction with MICCAI 2025, Daejeon, South Korea, September 23--27, 2025, Proceedings",
       "series": "Lecture Notes in Computer Science",
       "volume": "16489",
-      "publisher": "Springer",
-      "bibtex": "@inproceedings{mineo2027advancing,\n  title={Advancing Healthcare with Multimodal AI: Enhanced Diagnosis, Cognitive Monitoring, and Inclusive Medical Communication},\n  author={Mineo, Raffaele},\n  booktitle={Medical Image Computing and Computer Assisted Intervention -- MICCAI 2025 Doctoral Symposium},\n  series={Lecture Notes in Computer Science},\n  volume={16489},\n  year={2027},\n  organization={Springer}\n}"
+      "publisher": "Springer Nature",
+      "bibtex": "@inproceedings{mineo2027advancing,\n  title={Advancing Healthcare with Multimodal AI: Enhanced Diagnosis, Cognitive Monitoring, and Inclusive Medical},\n  author={Mineo, Raffaele},\n  booktitle={Medical Image Computing and Computer Assisted Intervention--MICCAI 2025 Doctoral Symposium: Held in Conjunction with MICCAI 2025, Daejeon, South Korea, September 23--27, 2025, Proceedings},\n  pages={155},\n  year={2027},\n  organization={Springer Nature}\n}",
+      "pages": "155-165",
+      "proceedingsLink": "https://link.springer.com/book/10.1007/978-3-032-25244-9"
     },
     {
       "title": "Proceedings of the International Workshop on Personalized Incremental Learning in Medicine (PILM ’25)",
