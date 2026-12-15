@@ -68,7 +68,7 @@ window.PROFILE_DATA = {
     },
     {
       "title": "Adaptive, efficient and deployable AI",
-      "text": "Federated and continual learning, prompt-based adaptation, post-training quantization, knowledge distillation, sparsification, pruning and edge deployment."
+      "text": "Federated and continual learning, prompt-based adaptation, model compression through knowledge distillation, post-training and mixed-precision quantization, sparsification and pruning, and edge deployment."
     },
     {
       "title": "Scientific and industrial sensing",

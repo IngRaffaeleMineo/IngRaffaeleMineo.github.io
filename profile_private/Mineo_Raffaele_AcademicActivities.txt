@@ -88,4 +88,4 @@ Research Timeline:
 - 2023-2026 - Italian Sign Language (LIS), multimodal communication and privacy-aware sensing
 - 2024 - Digital cognitive assessment
 - 2025 - Prompt-based adaptation, continual/incremental learning and federated learning
-- 2026 - Knowledge distillation, quantization, sparsification and pruning
+- 2026 - Model compression and efficient AI: knowledge distillation, quantization, sparsification and pruning

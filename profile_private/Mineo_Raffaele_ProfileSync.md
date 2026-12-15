@@ -57,6 +57,10 @@ Whenever a professional or scientific profile item changes, review and update al
 - Research field supplied by the owner: `Sistemi di elaborazione delle informazioni`; SSD `IINF-05/A` (former `ING-INF/05`); GSD `09/IINF-05` (former SC `09/H1`), pursuant to Italian MUR D.M. 639/2024. The code mapping is verified; describe these as the reference research field, not as evidence of a formally assigned employment classification or academic rank. Preserve the prior and current codes for Italian academic calls.
 - Do not change the publication inventory or email signatures for a thesis-description update.
 
+## Research theme synchronization
+
+- Under Efficient and embedded AI / Adaptive, efficient and deployable AI, explicitly include model compression through knowledge distillation, post-training and mixed-precision quantization, sparsification and pruning. Preserve the edge/embedded deployment scope. Keep the CV Research themes, website research-area cards and relevant biographical descriptions aligned. This does not change the publication inventory or its topic taxonomy.
+
 ## Complete Bio maintenance
 
 - `Mineo_Raffaele_CompleteBio.txt` is the exhaustive maintained biographical profile. Unlike ShortBio and LongBio, it must be reviewed and updated whenever any current role, education item, research line, collaboration, patent, publication/output, academic-service role, reviewing venue, award, teaching role, membership, qualification, language, technical competency or researcher-profile link changes. It must preserve the complete current lists rather than selectively summarizing them.
