@@ -303,7 +303,7 @@ window.PROFILE_DATA = {
       "period": "2016–2019",
       "degree": "B.Sc. in Computer Engineering",
       "org": "University of Catania",
-      "detail": "99/110. Thesis on Li-Fi optical data communication interfaces."
+      "detail": "99/110. Thesis: Design and implementation of an optical data-communication interface for Li-Fi applications."
     },
     {
       "period": "2016",

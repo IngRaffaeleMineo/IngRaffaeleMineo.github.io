@@ -65,7 +65,7 @@ EDUCATION
 - 2019–2021 | M.Sc. in Computer Engineering | University of Catania
   110/110 cum laude. Thesis: Prediction of paroxysmal events through an anomaly detection approach based on Transformers.
 - 2016–2019 | B.Sc. in Computer Engineering | University of Catania
-  99/110. Thesis on Li-Fi optical data communication interfaces.
+  99/110. Thesis: Design and implementation of an optical data-communication interface for Li-Fi applications.
 - 2016 | Scientific High School Diploma | Liceo Scientifico “L. Da Vinci”, Floridia
   97/100.
 
