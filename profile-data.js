@@ -291,7 +291,7 @@ window.PROFILE_DATA = {
       "period": "completed 2026",
       "degree": "National PhD in Artificial Intelligence - Health and Life Sciences",
       "org": "University Campus Bio-Medico of Rome, with University of Catania affiliation",
-      "detail": "37th cycle."
+      "detail": "37th cycle; defended 17 July 2026. Thesis: Multimodal Learning to Enhance Diagnosis, Monitoring and Accessibility in Healthcare. Research on multimodal deep learning for coronary stenosis and non-invasive FFR/iFR estimation from angiography, cognitive and behavioral assessment from facial dynamics, eye gaze and wearable signals, and privacy-aware Italian Sign Language recognition using multimodal data and radar. The thesis addresses robustness, generalization and deployment in realistic healthcare settings. Research field (Italian classification): Sistemi di elaborazione delle informazioni (Information Processing Systems). SSD IINF-05/A (formerly ING-INF/05); GSD 09/IINF-05 (formerly SC 09/H1)."
     },
     {
       "period": "2019–2021",

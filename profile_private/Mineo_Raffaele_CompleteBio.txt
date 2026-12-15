@@ -1,6 +1,6 @@
 COMPLETE BIOGRAPHICAL PROFILE / PROFILO BIOGRAFICO COMPLETO
 Dr. Eng. Raffaele Mineo
-Updated / Aggiornato: 28 October 2026 / 28 ottobre 2026
+Updated / Aggiornato: 15 December 2026 / 15 dicembre 2026
 
 Purpose
 This file is the exhaustive maintained biographical profile. Unlike the ShortBio and LongBio, it is intended to retain all currently maintained professional, academic, scientific, service, reviewing, teaching, technical and scholarly-profile information present in the repository.
@@ -11,7 +11,7 @@ ITA - BIO COMPLETA
 
 Dr. Eng. Raffaele Mineo è Research Fellow in Artificial Intelligence presso il Department of Industrial, Electrical, Electronic and Computer Engineering (DIEEI) dell'Università di Catania. Dal 2019 svolge attività di ricerca nel PeRCeiVe.AI Lab / comunità CVPL, con interessi che comprendono computer vision, medical AI, imaging cardiovascolare e fisiologia computazionale, sensing multimodale e radar, riconoscimento della Lingua dei Segni Italiana, neurocognitive AI, continual e federated learning, prompt-based adaptation, knowledge distillation, quantizzazione, sparsificazione, pruning, embedded AI e sistemi intelligenti per applicazioni scientifiche e industriali.
 
-Ha completato nel 2026 il National PhD in Artificial Intelligence - Health and Life Sciences presso l'University Campus Bio-Medico of Rome, con affiliazione all'Università di Catania. In precedenza ha conseguito la Laurea Magistrale in Computer Engineering all'Università di Catania nel 2021 con 110/110 e lode, la Laurea Triennale in Computer Engineering nel 2019 con 99/110 e il diploma di Liceo Scientifico nel 2016 con 97/100.
+Ha completato nel 2026 il National PhD in Artificial Intelligence - Health and Life Sciences presso l'University Campus Bio-Medico of Rome, con affiliazione all'Università di Catania. La tesi, discussa il 17 luglio 2026, è intitolata "Multimodal Learning to Enhance Diagnosis, Monitoring and Accessibility in Healthcare" e affronta l'apprendimento multimodale per la diagnosi cardiovascolare da angiografia, la valutazione cognitiva e comportamentale mediante segnali visivi e indossabili e il riconoscimento della Lingua dei Segni Italiana con modalità rispettose della privacy, incluso il radar. Settore scientifico-disciplinare di riferimento: IINF-05/A (già ING-INF/05), Sistemi di elaborazione delle informazioni; gruppo scientifico-disciplinare 09/IINF-05 (già settore concorsuale 09/H1). In precedenza ha conseguito la Laurea Magistrale in Computer Engineering all'Università di Catania nel 2021 con 110/110 e lode, la Laurea Triennale in Computer Engineering nel 2019 con 99/110 e il diploma di Liceo Scientifico nel 2016 con 97/100.
 
 La sua traiettoria di ricerca parte dall'analisi di segnali cerebrali e neuroimaging EEG/fMRI (2019-2020), prosegue con imaging toracico e analisi polmonare (2020), anomaly detection e sismologia vulcanica con INGV/EUROVOLC (2020-2021), imaging cardiovascolare e fisiologia computazionale con stima non invasiva di FFR/iFR da angiografia coronarica (2022-2023), riconoscimento multimodale della Lingua dei Segni Italiana e sensing privacy-aware basato anche su radar (2023-2026), digital cognitive assessment (2024), prompt-based adaptation, continual/incremental learning e federated learning (2025), fino ai temi di model compression ed efficient AI nel 2026, comprendenti knowledge distillation, post-training e mixed-precision quantization, sparsification e pruning.
 
@@ -29,7 +29,7 @@ ENG - COMPLETE BIO
 
 Dr. Eng. Raffaele Mineo is a Research Fellow in Artificial Intelligence at the Department of Industrial, Electrical, Electronic and Computer Engineering (DIEEI), University of Catania. Since 2019, he has carried out research within the PeRCeiVe.AI Lab / CVPL research community, with interests spanning computer vision, medical AI, cardiovascular imaging and computational physiology, multimodal and radar sensing, Italian Sign Language recognition, neurocognitive AI, continual and federated learning, prompt-based adaptation, knowledge distillation, quantization, sparsification, pruning, embedded AI, and intelligent systems for scientific and industrial applications.
 
-He completed the National PhD in Artificial Intelligence - Health and Life Sciences in 2026 at the University Campus Bio-Medico of Rome, with University of Catania affiliation. He previously obtained an M.Sc. in Computer Engineering from the University of Catania in 2021 with 110/110 cum laude, a B.Sc. in Computer Engineering in 2019 with 99/110, and a Scientific High School Diploma in 2016 with 97/100.
+He completed the National PhD in Artificial Intelligence - Health and Life Sciences in 2026 at the University Campus Bio-Medico of Rome, with University of Catania affiliation. His doctoral thesis, defended on 17 July 2026, is entitled "Multimodal Learning to Enhance Diagnosis, Monitoring and Accessibility in Healthcare". Research on multimodal deep learning for coronary stenosis and non-invasive FFR/iFR estimation from angiography, cognitive and behavioral assessment from facial dynamics, eye gaze and wearable signals, and privacy-aware Italian Sign Language recognition using multimodal data and radar. The thesis addresses robustness, generalization and deployment in realistic healthcare settings. Research field (Italian classification): Sistemi di elaborazione delle informazioni (Information Processing Systems). SSD IINF-05/A (formerly ING-INF/05); GSD 09/IINF-05 (formerly SC 09/H1). He previously obtained an M.Sc. in Computer Engineering from the University of Catania in 2021 with 110/110 cum laude, a B.Sc. in Computer Engineering in 2019 with 99/110, and a Scientific High School Diploma in 2016 with 97/100.
 
 His research trajectory began with brain-signal analysis and EEG/fMRI neuroimaging (2019-2020), followed by thoracic imaging and lung analysis (2020), anomaly detection and volcanic seismology with INGV/EUROVOLC (2020-2021), cardiovascular imaging and computational physiology with non-invasive FFR/iFR estimation from coronary angiography (2022-2023), multimodal Italian Sign Language recognition and privacy-aware sensing including radar (2023-2026), digital cognitive assessment (2024), prompt-based adaptation, continual/incremental learning and federated learning (2025), and model compression and efficient AI in 2026, including knowledge distillation, post-training and mixed-precision quantization, sparsification and pruning.
 
@@ -57,7 +57,11 @@ IDENTITY AND CURRENT PROFILE
 
 EDUCATION
 - completed 2026 | National PhD in Artificial Intelligence - Health and Life Sciences | University Campus Bio-Medico of Rome, with University of Catania affiliation
-  37th cycle.
+  37th cycle; defended 17 July 2026.
+  Thesis: Multimodal Learning to Enhance Diagnosis, Monitoring and Accessibility in Healthcare
+  Research on multimodal deep learning for coronary stenosis and non-invasive FFR/iFR estimation from angiography, cognitive and behavioral assessment from facial dynamics, eye gaze and wearable signals, and privacy-aware Italian Sign Language recognition using multimodal data and radar. The thesis addresses robustness, generalization and deployment in realistic healthcare settings.
+  Research field (Italian classification): Sistemi di elaborazione delle informazioni (Information Processing Systems). SSD IINF-05/A (formerly ING-INF/05); GSD 09/IINF-05 (formerly SC 09/H1).
+  Institutional thesis record: https://hdl.handle.net/20.500.12610/96983
 - 2019–2021 | M.Sc. in Computer Engineering | University of Catania
   110/110 cum laude. Thesis: Prediction of paroxysmal events through an anomaly detection approach based on Transformers.
 - 2016–2019 | B.Sc. in Computer Engineering | University of Catania
