@@ -56,17 +56,17 @@ IDENTITY AND CURRENT PROFILE
 - Motto: My Life is The Research, and I am truly lucky to be able to live it to the fullest 🙃
 
 EDUCATION
-- completed 2026 | National PhD in Artificial Intelligence - Health and Life Sciences | University Campus Bio-Medico of Rome, with University of Catania affiliation
+- completed 2026 | National PhD in Artificial Intelligence - Health and Life Sciences | University Campus Bio-Medico of Rome, Italy; affiliation: University of Catania, Italy
   37th cycle; defended 17 July 2026.
   Thesis: Multimodal Learning to Enhance Diagnosis, Monitoring and Accessibility in Healthcare
   Research on multimodal deep learning for coronary stenosis and non-invasive FFR/iFR estimation from angiography, cognitive and behavioral assessment from facial dynamics, eye gaze and wearable signals, and privacy-aware Italian Sign Language recognition using multimodal data and radar. The thesis addresses robustness, generalization and deployment in realistic healthcare settings.
   Research field (Italian classification): Sistemi di elaborazione delle informazioni (Information Processing Systems). SSD IINF-05/A (formerly ING-INF/05); GSD 09/IINF-05 (formerly SC 09/H1).
   Institutional thesis record: https://hdl.handle.net/20.500.12610/96983
-- 2019–2021 | M.Sc. in Computer Engineering | University of Catania
+- 2019–2021 | M.Sc. in Computer Engineering | University of Catania, Italy
   110/110 cum laude. Thesis: Prediction of paroxysmal events through an anomaly detection approach based on Transformers.
-- 2016–2019 | B.Sc. in Computer Engineering | University of Catania
+- 2016–2019 | B.Sc. in Computer Engineering | University of Catania, Italy
   99/110. Thesis: Design and implementation of an optical data-communication interface for Li-Fi applications.
-- 2016 | Scientific High School Diploma | Liceo Scientifico “L. Da Vinci”, Floridia
+- 2016 | Scientific High School Diploma | Liceo Scientifico “L. Da Vinci”, Floridia, Syracuse, Italy
   97/100.
 
 PROFESSIONAL AND RESEARCH EXPERIENCE
